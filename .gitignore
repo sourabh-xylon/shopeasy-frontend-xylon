@@ -1,0 +1,22 @@
+.vscode/
+.history/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+*.tmp
+*.log
+*.bak
+*.swp
+*.DS_Store
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+coverage/
+*.iml
+*.class
+src/utils/types.ts
+LightsailDefaultKey-ap-south-1 (1).pem

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
+/* Small helper to mirror Astro landing max widths used in the original project */
+.landing-left { max-width: 500px; }
+.preview-right { max-width: 400px; }
+
+.recharts-responsive-container {
+    padding: 1rem 0;
+}
+
+/* Product card utilities */
+.product-img-wrapper {
+  aspect-ratio: 3/4;
+  max-height: 280px;
+}
+
+.rating-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
